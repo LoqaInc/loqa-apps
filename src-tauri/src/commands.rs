@@ -422,6 +422,7 @@ pub fn set_overlay_opacity(app: tauri::AppHandle, opacity: f64) {
             state: None,
             radius: None,
             color: Some(tauri::utils::config::Color(0, 0, 0, (clamped * 255.0) as u8)),
+            ..Default::default()
         });
     }
 }
