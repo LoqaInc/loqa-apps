@@ -10,7 +10,7 @@
     "devDependencies": {
         "@wdio/cli": "^9",
         "@wdio/local-runner": "^9",
-        "@wdio/mocha-framework": "^9",
+        "@wdio/mocha-framework": "^10",
         "@wdio/spec-reporter": "^9",
         "edgedriver": "^6.3.0",
         "ts-node": "^10",
